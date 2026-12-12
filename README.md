@@ -8,7 +8,7 @@ Back-end developer and Computer Science student (Afya UNIMA, Maceió, Brazil). I
 - 💼 Co-founder and back-end developer at trIA
 - 📸 In-house developer at Lifetrailer Studio, where I build a kiosk management system for the studio's tablets
 - 📍 Maceió, Alagoas, Brazil
-- 🚀 Looking for an internship or my first Junior Back-End Developer role
+- 🚀 Looking for my first Junior Back-End Developer role
 
 ## 🛠️ Tech Stack
 

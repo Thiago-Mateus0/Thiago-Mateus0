@@ -8,7 +8,7 @@ Desenvolvedor back-end e estudante de Ciência da Computação (Afya UNIMA, Mace
 - 💼 Cofundador e desenvolvedor back-end no trIA
 - 📸 Desenvolvedor in-house no Lifetrailer Studio, onde construo um sistema de gestão em modo quiosque para os tablets do estúdio
 - 📍 Maceió, Alagoas, Brasil
-- 🚀 Em busca de estágio ou da primeira vaga como Dev Back-End Júnior
+- 🚀 Em busca da primeira vaga como Dev Back-End Júnior
 
 ## 🛠️ Tecnologias
 

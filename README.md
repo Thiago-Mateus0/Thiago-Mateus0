@@ -2,12 +2,13 @@
 
 # Hi, I'm Thiago 👋
 
-Computer Science student (Afya UNIMA, Maceió, Brazil) and in-house developer at **Lifetrailer Studio**, a photography studio. I started programming in 2026 and I prefer building things I can explain line by line.
+Back-end developer and Computer Science student (Afya UNIMA, Maceió, Brazil). I build and maintain in production a photography studio's management system and **trIA**, an ENEM-style exam platform for teachers. I work on back-end, databases and applied AI, always keeping the final decision in a person's hands. I started programming in 2026 and I prefer building things I can explain line by line.
 
 - 🎓 Currently in the 2nd semester of Computer Science
-- 💼 In-house developer at Lifetrailer Studio, where I build a kiosk management system for the studio's tablets
+- 💼 Co-founder and back-end developer at trIA
+- 📸 In-house developer at Lifetrailer Studio, where I build a kiosk management system for the studio's tablets
 - 📍 Maceió, Alagoas, Brazil
-- 🚀 Looking for an internship or my first Junior Full Stack Developer role
+- 🚀 Looking for an internship or my first Junior Back-End Developer role
 
 ## 🛠️ Tech Stack
 
@@ -17,7 +18,7 @@ Computer Science student (Afya UNIMA, Maceió, Brazil) and in-house developer at
 
 **Backend & Languages**
 
-![Backend](https://skillicons.dev/icons?i=py,fastapi,nodejs,c)
+![Backend](https://skillicons.dev/icons?i=go,py,fastapi,nodejs,c)
 
 **Database**
 
@@ -25,14 +26,16 @@ Computer Science student (Afya UNIMA, Maceió, Brazil) and in-house developer at
 
 **DevOps & Tools**
 
-![Tools](https://skillicons.dev/icons?i=git,github,linux)
+![Tools](https://skillicons.dev/icons?i=aws,docker,git,github,githubactions,linux)
 
 [![DigitalOcean](https://img.shields.io/badge/DigitalOcean-0080FF?style=for-the-badge&logo=digitalocean&logoColor=white)](https://www.digitalocean.com)
 
 ## 📂 Projects
 
+- **trIA**: platform in production where teachers build ENEM-style exams and practice tests with AI support. The teacher reviews and decides every question; the tool suggests content from the ENEM Reference Matrix. Go, PostgreSQL, framework-free JavaScript, a Python AI engine, running on AWS. Private repository.
 - **[Lifetrailer Studio](https://github.com/Thiago-Mateus0/lifetrailer-studio)**: kiosk-mode management system running in production on the tablets of a real photography studio. Business rules for money run inside Postgres (PL/pgSQL), with an append-only audit log, Altegio webhook integration and an AI assistant with spending caps. React + TypeScript, Node.js, PostgreSQL.
-- **Arkhé Finance**: personal finance app that imports Nubank CSVs, separates real spending from money passing through the account, and shows budgets, installments and subscriptions on mobile. Python, FastAPI, SQLite, React; 25 ADRs, automated tests and CI.
+- **[bot-vagas](https://github.com/Thiago-Mateus0/bot-vagas)**: finds internship openings, filters them by profile, tailors the résumé with a fact checker and fills in application forms; a person always reviews and submits them on the copilot. Python, Playwright, FastAPI, SQLite, Claude API.
+- **[Arkhé Finance](https://github.com/Thiago-Mateus0/Arkhe-finance)**: personal finance app that imports Nubank CSVs, separates real spending from money passing through the account, and shows budgets, installments and subscriptions on mobile. Python, FastAPI, SQLite, React; 25 ADRs, automated tests and CI.
 - **Extrator ENEM**: reads official ENEM exam PDFs and outputs each question as JSON, flagging anything it is not sure it read correctly. Built for a study platform I'm developing with a partner. Python, PyMuPDF, sandboxed execution, tests and CI.
 - **[Study Track](https://github.com/Thiago-Mateus0/Study-Track)**: my first project, a Python CLI that logs study sessions and tracks a daily goal.
 

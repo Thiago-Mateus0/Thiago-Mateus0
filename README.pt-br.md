@@ -4,7 +4,7 @@
 
 Desenvolvedor back-end e estudante de Ciência da Computação (Afya UNIMA, Maceió/AL). Construo e mantenho em produção o sistema de gestão de um estúdio de fotografia e o **trIA**, plataforma de provas no padrão ENEM para professores. Atuo em back-end, banco de dados e IA aplicada, com a decisão final sempre nas mãos de uma pessoa. Comecei a programar em 2026 e prefiro construir coisas que eu consigo explicar linha por linha.
 
-- 🎓 Cursando o 2º período de Ciência da Computação
+- 🎓 Cursando o 3º período de Ciência da Computação
 - 💼 Cofundador e desenvolvedor back-end no trIA
 - 📸 Desenvolvedor in-house no Lifetrailer Studio, onde construo um sistema de gestão em modo quiosque para os tablets do estúdio
 - 📍 Maceió, Alagoas, Brasil

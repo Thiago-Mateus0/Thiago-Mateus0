@@ -4,7 +4,7 @@
 
 Back-end developer and Computer Science student (Afya UNIMA, Maceió, Brazil). I build and maintain in production a photography studio's management system and **trIA**, an ENEM-style exam platform for teachers. I work on back-end, databases and applied AI, always keeping the final decision in a person's hands. I started programming in 2026 and I prefer building things I can explain line by line.
 
-- 🎓 Currently in the 2nd semester of Computer Science
+- 🎓 Currently in the 3rd semester of Computer Science
 - 💼 Co-founder and back-end developer at trIA
 - 📸 In-house developer at Lifetrailer Studio, where I build a kiosk management system for the studio's tablets
 - 📍 Maceió, Alagoas, Brazil
